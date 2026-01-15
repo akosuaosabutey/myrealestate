@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeEstate | Premium Real Estate</title>
+    <meta
+      name="description"
+      content="Find your dream home with LuxeEstate. Premium properties, rentals, and real estate services."
+    />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+        </a>
+        <div class="mobile-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="properties.html" class="nav-link">Properties</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li>
+            <a
+              href="properties.html"
+              class="btn btn-primary"
+              style="padding: 0.5rem 1.5rem"
+              >Find a Home</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Discover Your Dream Lifestyle</h1>
+        <p>
+          Exclusive properties in the world's most desirable locations.
+          Experience luxury living at its finest.
+        </p>
+
+        <div class="hero-search">
+          <div style="flex: 1; position: relative">
+            <i
+              class="fa-solid fa-location-dot"
+              style="
+                position: absolute;
+                left: 1rem;
+                top: 1rem;
+                color: var(--text-light);
+              "
+            ></i>
+            <input
+              type="text"
+              placeholder="Location, Zip, or Address"
+              style="
+                width: 100%;
+                padding: 0.8rem 1rem 0.8rem 2.8rem;
+                border: 1px solid var(--border);
+                border-radius: 4px;
+                outline: none;
+              "
+            />
+          </div>
+          <button class="btn btn-primary">Search</button>
+        </div>
+      </div>
+    </header>
+
+    
+    <!-- Marquee Section -->
+    <div class="marquee-section">
+      <div class="marquee-content">
+        <span class="marquee-item">★ #1 Real Estate Agency 2025</span>
+        <span class="marquee-item">★ Trusted by 10,000+ Families</span>
+        <span class="marquee-item">★ Award Winning Service</span>
+        <span class="marquee-item">★ Global Property Network</span>
+        <span class="marquee-item">★ Premium Listings Only</span>
+        <span class="marquee-item">★ Expert Consultants</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee-item">★ #1 Real Estate Agency 2025</span>
+        <span class="marquee-item">★ Trusted by 10,000+ Families</span>
+        <span class="marquee-item">★ Award Winning Service</span>
+      </div>
+    </div>
+
+    <!-- Featured Properties -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-8 reveal">
+          <h2 class="text-accent">Featured Listings</h2>
+          <h3>Explore Our Latest Properties</h3>
+        </div>
+
+        <div class="property-grid reveal">
+          <!-- Card 1 -->
+          <div
+            class="property-card"
+            onclick="window.location.href='properties.html'"
+          >
+            <div class="card-image">
+              <span class="card-badge">For Sale</span>
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Modern Villa"
+              />
+            </div>
+            <div class="card-details">
+              <div class="card-price">$2,500,000</div>
+              <h4 class="mb-4">Modern Hillside Villa</h4>
+              <div class="card-location">
+                <i class="fa-solid fa-map-marker-alt"></i> Beverly Hills, CA
+              </div>
+              <div class="card-features">
+                <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 3.5 Baths</span>
+                <span
+                  ><i class="fa-solid fa-ruler-combined"></i> 3,200 sqft</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="property-card"
+            onclick="window.location.href='properties.html'"
+          >
+            <div class="card-image">
+              <span class="card-badge">For Rent</span>
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Luxury Apartment"
+              />
+            </div>
+            <div class="card-details">
+              <div class="card-price">
+                $8,500
+                <span
+                  style="
+                    font-size: 1rem;
+                    color: var(--text-light);
+                    font-weight: normal;
+                  "
+                  >/mo</span
+                >
+              </div>
+              <h4 class="mb-4">Downtown Penthouse</h4>
+              <div class="card-location">
+                <i class="fa-solid fa-map-marker-alt"></i> New York, NY
+              </div>
+              <div class="card-features">
+                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                <span
+                  ><i class="fa-solid fa-ruler-combined"></i> 2,100 sqft</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="property-card"
+            onclick="window.location.href='properties.html'"
+          >
+            <div class="card-image">
+              <span class="card-badge">New</span>
+              <img
+                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Suburban Home"
+              />
+            </div>
+            <div class="card-details">
+              <div class="card-price">$1,200,000</div>
+              <h4 class="mb-4">Contemporary Family Home</h4>
+              <div class="card-location">
+                <i class="fa-solid fa-map-marker-alt"></i> Austin, TX
+              </div>
+              <div class="card-features">
+                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                <span
+                  ><i class="fa-solid fa-ruler-combined"></i> 4,500 sqft</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 3rem">
+          <a href="properties.html" class="btn btn-outline"
+            >View All Properties</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" style="background-color: white">
+      <div class="container reveal">
+        <div class="text-center mb-8">
+          <h2 class="text-accent">Why Choose Us</h2>
+          <h3>We Redefine Real Estate</h3>
+        </div>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            text-align: center;
+          "
+        >
+          <div>
+            <i
+              class="fa-solid fa-house-chimney-user"
+              style="
+                font-size: 3rem;
+                color: var(--accent);
+                margin-bottom: 1.5rem;
+              "
+            ></i>
+            <h4>Personalized Service</h4>
+            <p style="color: var(--text-light)">
+              We tailor our approach to your unique needs, ensuring a seamless
+              experience.
+            </p>
+          </div>
+          <div>
+            <i
+              class="fa-solid fa-chart-line"
+              style="
+                font-size: 3rem;
+                color: var(--accent);
+                margin-bottom: 1.5rem;
+              "
+            ></i>
+            <h4>Market Expertise</h4>
+            <p style="color: var(--text-light)">
+              Our deep market knowledge helps you make informed investment
+              decisions.
+            </p>
+          </div>
+          <div>
+            <i
+              class="fa-solid fa-handshake-simple"
+              style="
+                font-size: 3rem;
+                color: var(--accent);
+                margin-bottom: 1.5rem;
+              "
+            ></i>
+            <h4>Trusted Partners</h4>
+            <p style="color: var(--text-light)">
+              We work effectively to get you the best deal possible, with full
+              transparency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section
+      class="section"
+      style="background-color: var(--primary); color: white; text-align: center"
+    >
+      <div class="container reveal">
+        <h2 style="color: white; margin-bottom: 1rem">
+          Ready to Find Your New Home?
+        </h2>
+        <p
+          style="
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.9;
+          "
+        >
+          Contact our expert agents today and let us guide you through the
+          process of buying or renting your dream property.
+        </p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a
+              href="index.html"
+              class="logo"
+              style="margin-bottom: 1.5rem; display: inline-block; color: white"
+            >
+              <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+            </a>
+            <p style="color: var(--text-light)">
+              Premium real estate services for the modern lifestyle. value
+              driven and customer focused.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul>
+              <li>
+                <i class="fa-solid fa-location-dot"></i> 123 Luxury Lane, City,
+                ST
+              </li>
+              <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+              <li><i class="fa-solid fa-envelope"></i> info@luxeestate.com</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div style="display: flex; gap: 1rem; font-size: 1.5rem">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 LuxeEstate. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

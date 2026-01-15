@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | LuxeEstate</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Services Page Specific Styles */
+        .page-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .service-card {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(217, 119, 6, 0.1); /* Accent with opacity */
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--accent);
+            color: white;
+        }
+
+        .process-step {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+            margin-bottom: 3rem;
+        }
+        
+        .step-number {
+             font-family: 'Outfit', sans-serif;
+             font-size: 3rem;
+             font-weight: 700;
+             color: var(--border); /* Light grey initially */
+             line-height: 1;
+        }
+
+        .step-content h3 { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" style="background: var(--primary);">
+        <div class="container">
+            <a href="index.html" class="logo" style="color: white;">
+                <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+            </a>
+            <div class="mobile-toggle" style="color: white;">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Home</a></li>
+                <li><a href="properties.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Properties</a></li>
+                <li><a href="services.html" class="nav-link active" style="color: white;">Services</a></li>
+                <li><a href="about.html" class="nav-link" style="color: rgba(255,255,255,0.8);">About</a></li>
+                <li><a href="contact.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Contact</a></li>
+                <li><a href="properties.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Find a Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Expert Real Estate Services</h1>
+            <p style="opacity: 0.8; max-width: 600px; margin: 0 auto;">Comprehensive solutions for all your property needs, delivered with professionalism and care.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="property-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Buying Property</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem;">Expert guidance to find your dream home or ideal investment property within your budget.</p>
+                    <a href="contact.html" style="color: var(--accent); font-weight: 600;">Learn More &rarr;</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Selling Property</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem;">Strategic marketing and valuation to sell your property quickly and at the best price.</p>
+                    <a href="contact.html" style="color: var(--accent); font-weight: 600;">Get a Valuation &rarr;</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+                    <h3>Rentals & Leasing</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem;">Connecting tenants with quality homes and landlords with reliable occupants.</p>
+                    <a href="contact.html" style="color: var(--accent); font-weight: 600;">Find Rentals &rarr;</a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card reveal" style="transition-delay: 0.3s;">
+                    <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Property Management</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem;">Hassle-free management of your rental portfolio, from maintenance to tenant relations.</p>
+                    <a href="contact.html" style="color: var(--accent); font-weight: 600;">Discuss Management &rarr;</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="text-center mb-8 reveal">
+                <h2 class="text-accent">Our Process</h2>
+                <h3>How It Works</h3>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="process-step reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Consultation</h3>
+                        <p style="color: var(--text-light);">We meet to understand your goals, preferences, and budget. Whether buying or selling, we tailor a strategy just for you.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Search & Strategy</h3>
+                        <p style="color: var(--text-light);">We utilize our extensive network and market data to find the best opportunities or position your property for maximum exposure.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Negotiation & Closing</h3>
+                        <p style="color: var(--text-light);">Our experts handle inspections, paperwork, and negotiations to ensure a smooth, favorable transaction.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center reveal" style="margin-top: 3rem;">
+                <a href="contact.html" class="btn btn-primary">Start Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-block; color: white;">
+                        <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+                    </a>
+                    <p style="color: var(--text-light);">
+                        Premium real estate services for the modern lifestyle. value driven and customer focused.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                         <li><a href="properties.html">Properties</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Luxury Lane, City, ST</li>
+                        <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@luxeestate.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeEstate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

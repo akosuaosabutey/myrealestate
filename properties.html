@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties | LuxeEstate</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Page Specific Styles */
+        .page-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        
+        .filter-bar {
+            background: white;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .filter-select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            outline: none;
+            cursor: pointer;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 4rem;
+        }
+
+        .page-item {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .page-item.active, .page-item:hover {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" style="background: var(--primary);"> <!-- Force dark bg for non-hero pages initially -->
+        <div class="container">
+            <a href="index.html" class="logo" style="color: white;">
+                <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+            </a>
+            <div class="mobile-toggle" style="color: white;">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Home</a></li>
+                <li><a href="properties.html" class="nav-link active" style="color: white;">Properties</a></li>
+                <li><a href="services.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Services</a></li>
+                <li><a href="about.html" class="nav-link" style="color: rgba(255,255,255,0.8);">About</a></li>
+                <li><a href="contact.html" class="nav-link" style="color: rgba(255,255,255,0.8);">Contact</a></li>
+                <li><a href="properties.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Find a Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 style="color: white;">Available Properties</h1>
+            <p style="opacity: 0.8; max-width: 600px; margin: 0 auto;">Browse our curated list of premium properties available for sale and rent.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <select class="filter-select">
+                        <option value="">Property Type</option>
+                        <option value="house">House</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="villa">Villa</option>
+                        <option value="office">Office</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select class="filter-select">
+                        <option value="">Location</option>
+                        <option value="ny">New York</option>
+                        <option value="la">Los Angeles</option>
+                        <option value="miami">Miami</option>
+                        <option value="austin">Austin</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select class="filter-select">
+                        <option value="">Price Range</option>
+                        <option value="low">$0 - $500k</option>
+                        <option value="mid">$500k - $1M</option>
+                        <option value="high">$1M+</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" style="padding: 0.8rem 2rem;">Filter</button>
+            </div>
+
+            <!-- Property Grid -->
+            <div class="property-grid" style="margin-top: 4rem;">
+                
+                <!-- Prop 1 -->
+                <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge">For Sale</span>
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Villa">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$2,500,000</div>
+                        <h4 class="mb-4">Modern Hillside Villa</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> Beverly Hills, CA</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 4</span>
+                            <span><i class="fa-solid fa-bath"></i> 3.5</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 3,200 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prop 2 -->
+                <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge" style="background: #10B981;">For Rent</span>
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Apartment">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$8,500 <span style="font-size: 1rem; color: var(--text-light); font-weight: normal;">/mo</span></div>
+                        <h4 class="mb-4">Downtown Penthouse</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> New York, NY</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 3</span>
+                            <span><i class="fa-solid fa-bath"></i> 3</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 2,100 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prop 3 -->
+                <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Home">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$1,200,000</div>
+                        <h4 class="mb-4">Contemporary Family Home</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> Austin, TX</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 5</span>
+                            <span><i class="fa-solid fa-bath"></i> 4</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 4,500 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prop 4 -->
+                <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge">For Sale</span>
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mansion">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$5,900,000</div>
+                        <h4 class="mb-4">Luxury Waterfront Estate</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> Miami, FL</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 6</span>
+                            <span><i class="fa-solid fa-bath"></i> 7</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 6,000 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prop 5 -->
+                <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge">Pending</span>
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cottage">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$850,000</div>
+                        <h4 class="mb-4">Charming Suburban Cottage</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> Portland, OR</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 3</span>
+                            <span><i class="fa-solid fa-bath"></i> 2</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 1,800 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Prop 6 -->
+                 <div class="property-card reveal">
+                    <div class="card-image">
+                        <span class="card-badge">For Sale</span>
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loft">
+                    </div>
+                    <div class="card-details">
+                        <div class="card-price">$1,100,000</div>
+                        <h4 class="mb-4">Industrial City Loft</h4>
+                        <div class="card-location"><i class="fa-solid fa-map-marker-alt"></i> Chicago, IL</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 2</span>
+                            <span><i class="fa-solid fa-bath"></i> 2</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 1,500 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <div class="page-item"><i class="fa-solid fa-chevron-left"></i></div>
+                <div class="page-item active">1</div>
+                <div class="page-item">2</div>
+                <div class="page-item">3</div>
+                <div class="page-item"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-block; color: white;">
+                        <i class="fa-solid fa-building"></i> Luxe<span>Estate</span>
+                    </a>
+                    <p style="color: var(--text-light);">
+                        Premium real estate services for the modern lifestyle. value driven and customer focused.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                         <li><a href="properties.html">Properties</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Luxury Lane, City, ST</li>
+                        <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@luxeestate.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeEstate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
